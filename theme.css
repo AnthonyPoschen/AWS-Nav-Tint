@@ -1,0 +1,18 @@
+:root {
+  --palette-white: #ffffff;
+  --palette-black: #000000;
+  --palette-gray-ccc: #ccc;
+  --palette-gray-eee: #eee;
+  --palette-red-ffdddd: #ffdddd;
+  --palette-red-ffaaaa: #ffaaaa;
+  --palette-red-d8000c: #d8000c;
+  --palette-red-ffcccc: #ffcccc;
+  --palette-gray-121212: #121212;
+  --palette-gray-555: #555;
+  --palette-gray-444: #444;
+  --palette-red-ff4444: #ff4444;
+  --palette-red-ff2222: #ff2222;
+  --palette-red-ff6666: #ff6666;
+  --palette-gray-333: #333;
+  --palette-gray-aaa: #aaa;
+}

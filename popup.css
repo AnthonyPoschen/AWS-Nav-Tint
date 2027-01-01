@@ -1,10 +1,12 @@
+@import "./theme.css";
+
 /* Default light mode styles */
 body {
   font-family: sans-serif;
   width: 350px; /* Adjust width as needed */
   padding: 10px;
-  background-color: #ffffff;
-  color: #000000;
+  background-color: var(--palette-white);
+  color: var(--palette-black);
 }
 
 h1,
@@ -30,7 +32,7 @@ h2 {
   min-width: 40px; /* Ensure color picker has some width */
   height: 30px;
   padding: 0 2px; /* Minimal padding */
-  border: 1px solid #ccc;
+  border: 1px solid var(--palette-gray-ccc);
   cursor: pointer;
 }
 
@@ -42,7 +44,7 @@ h2 {
 hr {
   border: 0;
   height: 1px;
-  background: #ccc;
+  background: var(--palette-gray-ccc);
   margin: 15px 0;
 }
 
@@ -59,7 +61,7 @@ hr {
   justify-content: space-between;
   align-items: center;
   padding: 8px;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--palette-gray-eee);
 }
 
 #aliasList li:last-child {
@@ -70,7 +72,7 @@ hr {
   display: inline-block;
   width: 20px;
   height: 20px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--palette-gray-ccc);
   margin-right: 10px;
   vertical-align: middle; /* Align with text */
 }
@@ -82,9 +84,9 @@ hr {
 }
 
 .delete-button {
-  background-color: #ffdddd;
-  border: 1px solid #ffaaaa;
-  color: #d8000c;
+  background-color: var(--palette-red-ffdddd);
+  border: 1px solid var(--palette-red-ffaaaa);
+  color: var(--palette-red-d8000c);
   padding: 3px 8px;
   cursor: pointer;
   border-radius: 3px;
@@ -92,48 +94,48 @@ hr {
 }
 
 .delete-button:hover {
-  background-color: #ffcccc;
+  background-color: var(--palette-red-ffcccc);
 }
 
 /* Dark mode styles */
 @media (prefers-color-scheme: dark) {
   body {
-    background-color: #121212;
-    color: #ffffff;
+    background-color: var(--palette-gray-121212);
+    color: var(--palette-white);
   }
 
   #colorInput {
-    border: 1px solid #555;
+    border: 1px solid var(--palette-gray-555);
   }
 
   hr {
-    background: #555;
+    background: var(--palette-gray-555);
   }
 
   #aliasList li {
-    border-bottom: 1px solid #444;
+    border-bottom: 1px solid var(--palette-gray-444);
   }
 
   .color-preview {
-    border: 1px solid #555;
+    border: 1px solid var(--palette-gray-555);
   }
 
   .delete-button {
-    background-color: #ff4444;
-    border: 1px solid #ff2222;
-    color: #ffdddd;
+    background-color: var(--palette-red-ff4444);
+    border: 1px solid var(--palette-red-ff2222);
+    color: var(--palette-red-ffdddd);
   }
 
   .delete-button:hover {
-    background-color: #ff6666;
+    background-color: var(--palette-red-ff6666);
   }
   input {
-    background-color: #333;
-    color: #fff;
-    border: 1px solid #555;
+    background-color: var(--palette-gray-333);
+    color: var(--palette-white);
+    border: 1px solid var(--palette-gray-555);
   }
 
   input::placeholder {
-    color: #aaa;
+    color: var(--palette-gray-aaa);
   }
 }
